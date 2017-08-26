@@ -6,5 +6,7 @@ mutability
   - no `data` property on states
 - ability to lazy-load templates and activation functions
 - more explicit transition hooks
+- route guards that fire when the user tries to navigate *away* from a state, and allow the code to stop the transition from happening
+- the ability to delegate to/call component methods instead of activate/guard/whatever methods passed in with the state object
 
 I'll add to this list as I think of stuff
