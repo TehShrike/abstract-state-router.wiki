@@ -8,5 +8,6 @@ mutability
 - more explicit transition hooks
 - route guards that fire when the user tries to navigate *away* from a state, and allow the code to stop the transition from happening
 - the ability to delegate to/call component methods instead of activate/guard/whatever methods passed in with the state object
+- server-side rendering: add optional "serverSideRender" function to renderer API
 
 I'll add to this list as I think of stuff
