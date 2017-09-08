@@ -12,5 +12,6 @@ mutability
 - server-side rendering: add optional "serverSideRender" function to renderer API
 - support "not found" pages by just adding a `*` route
      - turn `notFound` event into a regular error
+- change the resolve function to take an arguments object instead of two ordered arguments before the callback
 
 I'll add to this list as I think of stuff
