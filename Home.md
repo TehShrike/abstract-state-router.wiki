@@ -13,5 +13,6 @@ mutability
 - support "not found" pages by just adding a `*` route
      - turn `notFound` event into a regular error
 - change the resolve function to take an arguments object instead of two ordered arguments before the callback
+- state transition events should always emit the full list of states being transitioned to (maybe even all the states being transitioned from) instead of just the leaf state.  Essentially https://github.com/TehShrike/abstract-state-router/pull/113 but replace the first argument with the third argument.
 
 I'll add to this list as I think of stuff
