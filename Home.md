@@ -6,10 +6,12 @@ mutability
     - throw errors at construction-time if a state doesn't have a parent
     - no `data` property on states
 - ability to lazy-load templates and activation functions
+     - template/activate need to be able to be supplied by functions that return promises
 - more explicit transition hooks
 - route guards that fire when the user tries to navigate *away* from a state, and allow the code to stop the transition from happening
 - the ability to delegate to/call component methods instead of activate/guard/whatever methods passed in with the state object
 - server-side rendering: add optional "serverSideRender" function to renderer API
+     - or... maybe just implement it in its own module that takes the same state array
 - support "not found" pages by just adding a `*` route
      - turn `notFound` event into a regular error
 - change the resolve function to take an arguments object instead of two ordered arguments before the callback
