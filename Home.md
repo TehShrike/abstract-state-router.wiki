@@ -16,5 +16,6 @@ mutability
 - state transition events should always emit the full list of states being transitioned to (maybe even all the states being transitioned from) instead of just the leaf state.  Essentially https://github.com/TehShrike/abstract-state-router/pull/113 but replace the first argument with the third argument.
 - require that a hash-brown-router location implementation always be passed in - don't include the hash one by default
     - don't force people to instantiate the hash-brown-router, just the location
+- `stateIsActive` should iterate over the full list of parameters that affect the state (its parameters and the parameters of its ancestors), instead of just the properties on the object that were passed in
 
 I'll add to this list as I think of stuff
