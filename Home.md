@@ -19,5 +19,8 @@ mutability
 - require that a hash-brown-router location implementation always be passed in - don't include the hash one by default
     - don't force people to instantiate the hash-brown-router, just the location
 - `stateIsActive` should iterate over the full list of parameters that affect the state (its parameters and the parameters of its ancestors), instead of just the properties on the object that were passed in
+- drop the `reset` method of renderers
+	- it will make component code work the way people expect https://github.com/TehShrike/svelte-state-renderer/issues/7#issuecomment-302726671
+	- it will make abstract-state-router code a lot more simple: no more create/change/destroy, just create/destroy
 
 I'll add to this list as I think of stuff
