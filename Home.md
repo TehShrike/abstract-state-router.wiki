@@ -22,5 +22,7 @@ mutability
 - drop the `reset` method of renderers
 	- it will make component code work the way people expect https://github.com/TehShrike/svelte-state-renderer/issues/7#issuecomment-302726671
 	- it will make abstract-state-router code a lot more simple: no more create/change/destroy, just create/destroy
+- The ability to define placeholder components for states
+	- maybe the ability to set a global placeholder component?
 
 I'll add to this list as I think of stuff
